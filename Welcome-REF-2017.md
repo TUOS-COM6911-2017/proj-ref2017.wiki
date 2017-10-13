@@ -20,7 +20,7 @@
 
 ### Weijiang Gloria Lin
 
-"I spent 30 min to try to rejoin a team page that I created."
+"I spent 30 min to try to rejoin the team page that I created."
 
 # Supervisors
 
