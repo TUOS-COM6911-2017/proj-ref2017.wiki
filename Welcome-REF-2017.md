@@ -16,9 +16,11 @@
 
 ### Eleanor Woodhead
 
-""
+"I want to go on with a basement adventure!"
 
 ### Weijiang Gloria Lin
+
+"I spent 30 min to try to rejoin a team page that I created."
 
 # Supervisors
 
