@@ -1,7 +1,7 @@
 I'd presume this would be the last slide of the presentation.
 I'm thinking it would look like a graphic akin to this, i.e. the entire slide is just this one graphic.
 
-![](https://i.imgur.com/dvgh6ZY.png)
+![](https://i.imgur.com/OgI7S5T.png)
 Stuff from here on out would be what I say when the slide is up.
 
 The data extraction and cleaning stage shall last 2 weeks and will involve using programs to first of all download key points of data from the RAE and REF websites, then processing this data in **python/excel, need to find out** in order to use it in  statistical packages.
