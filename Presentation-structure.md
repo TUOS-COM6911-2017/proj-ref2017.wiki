@@ -20,7 +20,7 @@
         
 * Approach
     * What are the features that potentially correlate with one another and contribute to the final score [ACTION by the group]
-    * Looking at data throug the ranking approach
+    * Looking at data through the ranking approach
         * Choose UOA
         * Start with top university until the bottom
     * Think about dependencies between features
