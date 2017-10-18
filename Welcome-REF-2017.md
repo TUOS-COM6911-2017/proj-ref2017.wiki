@@ -13,7 +13,7 @@ The primary purpose of REF 2014 was to assess the quality of research and produc
 
 ### Rawaida Kamarudin
 
-"Just get it on with."
+"Just get on with it."
 
 ### George Chrysostomou
 
