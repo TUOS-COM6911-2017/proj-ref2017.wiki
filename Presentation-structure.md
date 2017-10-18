@@ -5,14 +5,14 @@
 * Aim of project: to develop a model to predict REF scores
 
 * Literature review
-    * Impact analysis by KCL [ACTION by Gloria]
+    * Impact analysis by KCL 
         * What they did
         * What methodology they adopted
         * Screenshots of reports and metrics
         * Upload on github
-    * Text processing [ACTION by George]
+    * Text processing 
         * How to incorporate tf.idf in finding correlations
-    * Machine learning [?]
+    * Machine learning 
         * Specify prediction model for specific purpose
         * Component we need
         * The model may be subject to changes
