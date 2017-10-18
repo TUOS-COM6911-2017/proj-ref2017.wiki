@@ -7,3 +7,6 @@ https://arxiv.org/pdf/1411.1996v2.pdf
 
 Article which mentions why metrics might never replace peer review for REF:
 https://www.chemistryworld.com/news/can-research-quality-be-predicted-by-metrics/8077.article
+
+Article on REF metrics vs peer review:
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179722
