@@ -13,3 +13,6 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179722
 
 Detailed study for impact analysis - through text mining and synthetic analysis:
 http://www.hefce.ac.uk/pubs/rereports/Year/2015/analysisREFimpact/
+
+REF timeline:
+http://www.ref.ac.uk/2014/about/timetable/
