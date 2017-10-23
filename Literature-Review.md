@@ -10,3 +10,6 @@ https://www.chemistryworld.com/news/can-research-quality-be-predicted-by-metrics
 
 Article on REF metrics vs peer review:
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0179722
+
+Detailed study for impact analysis - through text mining and synthetic analysis:
+http://www.hefce.ac.uk/pubs/rereports/Year/2015/analysisREFimpact/
