@@ -16,3 +16,6 @@ http://www.hefce.ac.uk/pubs/rereports/Year/2015/analysisREFimpact/
 
 REF timeline:
 http://www.ref.ac.uk/2014/about/timetable/
+
+General analysis Done by REF2014 team:-
+http://www.ref.ac.uk/2014/results/analysis/
